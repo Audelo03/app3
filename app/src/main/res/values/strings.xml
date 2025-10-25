@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">PracticaSQLite</string>
+
+    <string-array name="tabla">
+        <item>Id</item>
+        <item>Nombre</item>
+        <item>Apellidos</item>
+        <item>Celular</item>
+        <item>Correo</item>
+        <item>Taller</item>
+    </string-array>
+
+    <string-array name="tallerDisponible">
+        <item>Todos</item>
+        <item>Oracle</item>
+        <item>Clouding</item>
+        <item>Arduino</item>
+        <item>Python</item>
+        <item>Android</item>
+        <item>Seguridad en redes</item>
+    </string-array>
+
+</resources>
